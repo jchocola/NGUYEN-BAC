@@ -1,0 +1,234 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact",
+    "download_cv": "Download CV"
+  },
+  "hero": {
+    "greeting": "Hi there 👋",
+    "first_name": "NGUYEN",
+    "last_name": "BAC",
+    "role": "Flutter Developer",
+    "tagline": "I build beautiful, high-performance cross-platform applications with Flutter.",
+    "view_work": "View My Work",
+    "contact": "Contact Me",
+    "about_overline": "About Me"
+  },
+  "stats": {
+    "experience": "Years Experience",
+    "projects": "Projects Completed",
+    "clients": "Happy Clients",
+    "commitment": "Commitment"
+  },
+  "story": {
+    "overline": "My Story",
+    "title": "My Story",
+    "p1": "I started my journey in mobile development because I love turning ideas into real products that people use every day. Flutter gives me the power to build cross-platform apps with beautiful UI and native performance.",
+    "p2": "I'm always learning, exploring new technologies and challenging myself to build better experiences.",
+    "signature": "Nguyen Bac"
+  },
+  "about": {
+    "title": "About Me",
+    "p1": "I'm a passionate Flutter developer with 3+ years of experience building mobile apps that are fast, beautiful, and user-friendly.",
+    "p2": "I love turning ideas into real products.",
+    "learn": "Always Learning New Things",
+    "more_about_me": "More About Me"
+  },
+  "skills": {
+    "overline": "Core Skills",
+    "title": "My Skills",
+    "subtitle": "Technologies I use to build fast, beautiful and user-friendly mobile applications.",
+    "core": "Core Skills",
+    "view_all": "View All Skills",
+    "tools": "Tools & Technologies",
+    "approach": "My Approach",
+    "learning": "Currently Learning",
+    "quote": "Learning never exhausts the mind.",
+    "let_build": "Let's Build Something"
+  },
+  "skill": {
+    "flutter": "Flutter",
+    "flutter_desc": "Building cross-platform apps with beautiful UI and great performance.",
+    "dart": "Dart",
+    "dart_desc": "Writing clean, modern and efficient code.",
+    "firebase": "Firebase",
+    "firebase_desc": "Authentication, Firestore, Storage, Functions.",
+    "ux": "UI/UX Design",
+    "ux_desc": "Designing intuitive and engaging user experiences.",
+    "git": "Git & GitHub",
+    "git_desc": "Version control and collaboration.",
+    "state": "State Management",
+    "state_desc": "Bloc, Provider, Riverpod — scalable state solutions."
+  },
+  "approach": {
+    "understand": "Understand",
+    "understand_desc": "I deeply understand the problem and the user needs to create the right solution.",
+    "plan": "Plan & Code",
+    "plan_desc": "I write clean, scalable and maintainable code using best practices.",
+    "test": "Test & Improve",
+    "test_desc": "I test thoroughly and iterate to deliver the best experience.",
+    "deploy": "Deploy & Support",
+    "deploy_desc": "I deploy with confidence and ensure continuous support."
+  },
+  "learning": {
+    "animations": "Advanced Animations in Flutter",
+    "architecture": "Clean Architecture",
+    "web": "Flutter Web",
+    "go": "Go (Golang)"
+  },
+  "experience": {
+    "overline": "Experience Journey",
+    "title": "Experience Journey",
+    "exp1": {
+      "period": "2021 - Now",
+      "title": "Flutter Developer",
+      "place": "Freelance / Remote",
+      "desc": "Building cross-platform mobile apps with Flutter for clients around the world."
+    },
+    "exp2": {
+      "period": "2020 - 2021",
+      "title": "Mobile Developer",
+      "place": "Tech Startup",
+      "desc": "Worked on internal tools and mobile solutions using Flutter and Firebase."
+    },
+    "exp3": {
+      "period": "2019 - 2020",
+      "title": "Learner & Explorer",
+      "place": "Self Study",
+      "desc": "Explored programming, UI/UX and mobile development."
+    }
+  },
+  "hobbies": {
+    "overline": "Beyond Code",
+    "title": "Beyond Code",
+    "subtitle": "I'm not just coding. Here's what I enjoy:",
+    "traveling": "Traveling",
+    "traveling_desc": "Explore new places",
+    "photography": "Photography",
+    "photography_desc": "Capture moments",
+    "gaming": "Gaming",
+    "gaming_desc": "Play to relax",
+    "reading": "Reading",
+    "reading_desc": "Tech & productivity",
+    "music": "Music",
+    "music_desc": "Lo-fi & Chill",
+    "gym": "Gym",
+    "gym_desc": "Stay healthy"
+  },
+  "projects": {
+    "overline": "Projects",
+    "title": "My Projects",
+    "subtitle": "Here are some of the projects I've worked on. Each one taught me something new.",
+    "view_all": "View All Projects",
+    "view_github": "View on GitHub",
+    "live_demo": "Live Demo",
+    "view_code": "View Code",
+    "no_results": "No projects found",
+    "no_results_desc": "Try selecting a different category.",
+    "some_numbers": "Some Numbers",
+    "filter": {
+      "all": "All",
+      "mobile": "Mobile Apps",
+      "web": "Web Apps",
+      "ui": "UI/UX",
+      "tools": "Tools",
+      "latest": "Latest First"
+    },
+    "sport": {
+      "title": "Sport Hub",
+      "category": "Fitness",
+      "desc": "A fitness tracking app with workout plans, progress tracking and analytics."
+    },
+    "task": {
+      "title": "TaskFlow",
+      "category": "Productivity",
+      "desc": "A modern task management app to organize your work and boost productivity."
+    },
+    "foodie": {
+      "title": "Foodie App",
+      "category": "Food & Drink",
+      "desc": "Discover recipes, restaurants, and food near you."
+    },
+    "finance": {
+      "title": "Finance Tracker",
+      "category": "Finance",
+      "desc": "Personal finance manager to track expenses, income and budgets."
+    },
+    "chatify": {
+      "title": "Chatify",
+      "category": "Social",
+      "desc": "Real-time chat application with beautiful UI and secure authentication."
+    },
+    "portfolio": {
+      "title": "Portfolio Website",
+      "category": "Web",
+      "desc": "My personal portfolio website built with modern design."
+    }
+  },
+  "cta": {
+    "title": "Let's Work Together",
+    "subtitle": "Have a project in mind or want to collaborate? Feel free to reach out!",
+    "button": "Get In Touch",
+    "idea": {
+      "title": "Have an idea?",
+      "subtitle": "Let's build something amazing together!"
+    }
+  },
+  "contact": {
+    "overline": "Get In Touch",
+    "title": "Let's Work",
+    "title_gradient": "Together!",
+    "subtitle": "Have a project in mind or want to collaborate? Feel free to reach out, I'd love to hear from you!",
+    "info": {
+      "title": "Contact Information",
+      "email": "Email",
+      "location": "Location",
+      "phone": "Phone",
+      "availability": "Availability",
+      "email_value": "nguyenbac.dev@gmail.com",
+      "location_value": "Vietnam, Ho Chi Minh City",
+      "phone_value": "+84 123 456 789"
+    },
+    "open_for_work": "Open for work",
+    "connect": "Connect With Me",
+    "form": {
+      "title": "Send Me a Message",
+      "name": "Your Name",
+      "email": "Your Email",
+      "subject": "Subject",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "secure": "Your information is 100% secure and will never be shared.",
+      "sending": "Sending...",
+      "success": "Message sent! I'll get back to you soon.",
+      "error": "Something went wrong. Please try again."
+    },
+    "build": {
+      "title": "Let's Build Something Amazing",
+      "subtitle": "I'm always excited to work on new projects and bring ideas to life.",
+      "app": "Mobile App Development",
+      "web": "Web Development",
+      "ui": "UI/UX Design",
+      "open_source": "Open Source Collaboration"
+    },
+    "location": {
+      "title": "Where I'm Located",
+      "city": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "view_maps": "View on Google Maps"
+    },
+    "quick_chat": "Prefer a quick chat?",
+    "quick_chat_desc": "Let's connect!",
+    "schedule_call": "Schedule a Call",
+    "schedule_call_desc": "Book a 30 min call",
+    "chat_telegram": "Chat on Telegram",
+    "chat_telegram_desc": "Let's talk directly"
+  },
+  "footer": {
+    "rights": "Nguyen Bac. All rights reserved.",
+    "made_with": "Made with Flutter"
+  }
+}

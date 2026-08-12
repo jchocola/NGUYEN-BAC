@@ -1,0 +1,234 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "projects": "Dự án",
+    "skills": "Kỹ năng",
+    "contact": "Liên hệ",
+    "download_cv": "Tải CV"
+  },
+  "hero": {
+    "greeting": "Xin chào 👋",
+    "first_name": "NGUYỄN",
+    "last_name": "BẮC",
+    "role": "Lập trình viên Flutter",
+    "tagline": "Tôi xây dựng các ứng dụng đa nền tảng đẹp, nhanh và hiệu suất cao bằng Flutter.",
+    "view_work": "Xem dự án",
+    "contact": "Liên hệ tôi",
+    "about_overline": "Giới thiệu"
+  },
+  "stats": {
+    "experience": "Năm kinh nghiệm",
+    "projects": "Dự án hoàn thành",
+    "clients": "Khách hàng hài lòng",
+    "commitment": "Tận tâm"
+  },
+  "story": {
+    "overline": "Câu chuyện của tôi",
+    "title": "Câu chuyện của tôi",
+    "p1": "Tôi bắt đầu hành trình lập trình mobile vì tôi thích biến ý tưởng thành sản phẩm thực tế mà mọi người dùng mỗi ngày. Flutter cho tôi khả năng xây dựng ứng dụng đa nền tảng với UI đẹp và hiệu năng cao.",
+    "p2": "Tôi luôn học hỏi, khám phá công nghệ mới và thử thách bản thân để tạo ra những trải nghiệm tốt hơn.",
+    "signature": "Nguyễn Bắc"
+  },
+  "about": {
+    "title": "Về tôi",
+    "p1": "Tôi là lập trình viên Flutter đam mê với hơn 3 năm kinh nghiệm xây dựng ứng dụng mobile nhanh, đẹp và thân thiện với người dùng.",
+    "p2": "Tôi thích biến ý tưởng thành sản phẩm thực tế.",
+    "learn": "Luôn học hỏi điều mới",
+    "more_about_me": "Tìm hiểu thêm"
+  },
+  "skills": {
+    "overline": "Kỹ năng",
+    "title": "Kỹ năng của tôi",
+    "subtitle": "Công nghệ tôi sử dụng để xây dựng ứng dụng mobile nhanh, đẹp và thân thiện.",
+    "core": "Kỹ năng chính",
+    "view_all": "Xem tất cả",
+    "tools": "Công cụ & Công nghệ",
+    "approach": "Phương pháp của tôi",
+    "learning": "Đang học",
+    "quote": "Học tập không bao giờ làm cạn kiệt trí óc.",
+    "let_build": "Hãy cùng xây dựng"
+  },
+  "skill": {
+    "flutter": "Flutter",
+    "flutter_desc": "Xây dựng ứng dụng đa nền tảng với UI đẹp và hiệu năng cao.",
+    "dart": "Dart",
+    "dart_desc": "Viết mã sạch, hiện đại và hiệu quả.",
+    "firebase": "Firebase",
+    "firebase_desc": "Authentication, Firestore, Storage, Functions.",
+    "ux": "Thiết kế UI/UX",
+    "ux_desc": "Thiết kế trải nghiệm người dùng trực quan và hấp dẫn.",
+    "git": "Git & GitHub",
+    "git_desc": "Quản lý phiên bản và cộng tác.",
+    "state": "Quản lý trạng thái",
+    "state_desc": "Bloc, Provider, Riverpod — giải pháp trạng thái có khả năng mở rộng."
+  },
+  "approach": {
+    "understand": "Thấu hiểu",
+    "understand_desc": "Tôi hiểu sâu vấn đề và nhu cầu người dùng để tạo ra giải pháp đúng đắn.",
+    "plan": "Lên kế hoạch & Viết mã",
+    "plan_desc": "Tôi viết mã sạch, có khả năng mở rộng và dễ bảo trì theo các phương pháp tốt nhất.",
+    "test": "Kiểm thử & Cải tiến",
+    "test_desc": "Tôi kiểm thử kỹ lưỡng và lặp lại để mang đến trải nghiệm tốt nhất.",
+    "deploy": "Triển khai & Hỗ trợ",
+    "deploy_desc": "Tôi triển khai tự tin và đảm bảo hỗ trợ liên tục."
+  },
+  "learning": {
+    "animations": "Animation nâng cao trong Flutter",
+    "architecture": "Clean Architecture",
+    "web": "Flutter Web",
+    "go": "Go (Golang)"
+  },
+  "experience": {
+    "overline": "Hành trình kinh nghiệm",
+    "title": "Hành trình kinh nghiệm",
+    "exp1": {
+      "period": "2021 - Nay",
+      "title": "Lập trình viên Flutter",
+      "place": "Freelance / Remote",
+      "desc": "Xây dựng ứng dụng mobile đa nền tảng bằng Flutter cho khách hàng trên toàn thế giới."
+    },
+    "exp2": {
+      "period": "2020 - 2021",
+      "title": "Lập trình viên Mobile",
+      "place": "Startup Công nghệ",
+      "desc": "Làm công cụ nội bộ và giải pháp mobile bằng Flutter và Firebase."
+    },
+    "exp3": {
+      "period": "2019 - 2020",
+      "title": "Người học hỏi",
+      "place": "Tự học",
+      "desc": "Khám phá lập trình, UI/UX và phát triển mobile."
+    }
+  },
+  "hobbies": {
+    "overline": "Ngoài code",
+    "title": "Ngoài code",
+    "subtitle": "Tôi không chỉ viết code. Đây là những gì tôi thích:",
+    "traveling": "Du lịch",
+    "traveling_desc": "Khám phá nơi mới",
+    "photography": "Nhiếp ảnh",
+    "photography_desc": "Ghi lại khoảnh khắc",
+    "gaming": "Chơi game",
+    "gaming_desc": "Thư giãn",
+    "reading": "Đọc sách",
+    "reading_desc": "Công nghệ & năng suất",
+    "music": "Âm nhạc",
+    "music_desc": "Lo-fi & Chill",
+    "gym": "Gym",
+    "gym_desc": "Giữ sức khỏe"
+  },
+  "projects": {
+    "overline": "Dự án",
+    "title": "Dự án của tôi",
+    "subtitle": "Đây là một số dự án tôi đã thực hiện. Mỗi dự án dạy tôi điều gì đó mới.",
+    "view_all": "Xem tất cả dự án",
+    "view_github": "Xem trên GitHub",
+    "live_demo": "Demo trực tiếp",
+    "view_code": "Xem mã",
+    "no_results": "Không tìm thấy dự án",
+    "no_results_desc": "Hãy thử chọn danh mục khác.",
+    "some_numbers": "Một số con số",
+    "filter": {
+      "all": "Tất cả",
+      "mobile": "Ứng dụng Mobile",
+      "web": "Ứng dụng Web",
+      "ui": "UI/UX",
+      "tools": "Công cụ",
+      "latest": "Mới nhất"
+    },
+    "sport": {
+      "title": "Sport Hub",
+      "category": "Thể thao",
+      "desc": "Ứng dụng theo dõi thể hình với kế hoạch tập luyện, theo dõi tiến độ và phân tích."
+    },
+    "task": {
+      "title": "TaskFlow",
+      "category": "Năng suất",
+      "desc": "Ứng dụng quản lý công việc hiện đại giúp sắp xếp công việc và tăng năng suất."
+    },
+    "foodie": {
+      "title": "Foodie App",
+      "category": "Ẩm thực",
+      "desc": "Khám phá công thức, nhà hàng và món ăn gần bạn."
+    },
+    "finance": {
+      "title": "Finance Tracker",
+      "category": "Tài chính",
+      "desc": "Quản lý tài chính cá nhân theo dõi chi tiêu, thu nhập và ngân sách."
+    },
+    "chatify": {
+      "title": "Chatify",
+      "category": "Xã hội",
+      "desc": "Ứng dụng chat thời gian thực với UI đẹp và xác thực an toàn."
+    },
+    "portfolio": {
+      "title": "Website Portfolio",
+      "category": "Web",
+      "desc": "Website portfolio cá nhân của tôi được xây dựng với thiết kế hiện đại."
+    }
+  },
+  "cta": {
+    "title": "Hãy làm việc cùng nhau",
+    "subtitle": "Bạn có ý tưởng hay muốn hợp tác? Đừng ngần ngại liên hệ nhé!",
+    "button": "Liên hệ ngay",
+    "idea": {
+      "title": "Bạn có ý tưởng?",
+      "subtitle": "Hãy cùng xây dựng điều tuyệt vời!"
+    }
+  },
+  "contact": {
+    "overline": "Liên hệ",
+    "title": "Hãy cùng",
+    "title_gradient": "làm việc!",
+    "subtitle": "Bạn có ý tưởng hay muốn hợp tác? Đừng ngần ngại liên hệ, tôi rất muốn lắng nghe bạn!",
+    "info": {
+      "title": "Thông tin liên hệ",
+      "email": "Email",
+      "location": "Địa điểm",
+      "phone": "Điện thoại",
+      "availability": "Tình trạng",
+      "email_value": "nguyenbac.dev@gmail.com",
+      "location_value": "Việt Nam, TP. Hồ Chí Minh",
+      "phone_value": "+84 123 456 789"
+    },
+    "open_for_work": "Sẵn sàng nhận việc",
+    "connect": "Kết nối với tôi",
+    "form": {
+      "title": "Gửi tin nhắn cho tôi",
+      "name": "Tên của bạn",
+      "email": "Email của bạn",
+      "subject": "Chủ đề",
+      "message": "Nội dung",
+      "submit": "Gửi tin nhắn",
+      "secure": "Thông tin của bạn được bảo mật 100% và không bao giờ bị chia sẻ.",
+      "sending": "Đang gửi...",
+      "success": "Tin nhắn đã được gửi! Tôi sẽ phản hồi sớm.",
+      "error": "Đã có lỗi xảy ra. Vui lòng thử lại."
+    },
+    "build": {
+      "title": "Hãy cùng xây dựng điều tuyệt vời",
+      "subtitle": "Tôi luôn hào hứng làm việc trên các dự án mới và biến ý tưởng thành hiện thực.",
+      "app": "Phát triển ứng dụng Mobile",
+      "web": "Phát triển Web",
+      "ui": "Thiết kế UI/UX",
+      "open_source": "Cộng tác mã nguồn mở"
+    },
+    "location": {
+      "title": "Tôi đang ở đâu",
+      "city": "TP. Hồ Chí Minh",
+      "country": "Việt Nam",
+      "view_maps": "Xem trên Google Maps"
+    },
+    "quick_chat": "Muốn trò chuyện nhanh?",
+    "quick_chat_desc": "Kết nối nhé!",
+    "schedule_call": "Đặt lịch gọi",
+    "schedule_call_desc": "Cuộc gọi 30 phút",
+    "chat_telegram": "Chat qua Telegram",
+    "chat_telegram_desc": "Trò chuyện trực tiếp"
+  },
+  "footer": {
+    "rights": "Nguyễn Bắc. Bảo lưu mọi quyền.",
+    "made_with": "Xây dựng với Flutter"
+  }
+}
